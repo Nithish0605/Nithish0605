@@ -17,7 +17,7 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=Nithish0605&color=blueviolet&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Nithish0605&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -134,11 +134,11 @@ An AI-powered academic project review assistant concept designed to help student
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nithish0605&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nithish0605&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish0605&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish0605&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Nithish0605&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Nithish0605&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -146,7 +146,11 @@ An AI-powered academic project review assistant concept designed to help student
 
 ## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nithish0605&theme=tokyo-night&hide_border=true"/>
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nithish0605&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+
+</div>
 
 ---
 
